@@ -15,7 +15,7 @@ export const SETS = {
 // Проверка настроек. Возвращает текст ошибки или null.
 export function validateOptions({ length, lower, upper, digits, symbols }) {
   const n = Number(length);
-  if (!Number.isInteger(n) || n <= MIN_LENGTH || n > MAX_LENGTH)
+  if (!Number.isInteger(n) || n < MIN_LENGTH || n > MAX_LENGTH)
     return `Длина должна быть от ${MIN_LENGTH} до ${MAX_LENGTH} символов`;
   if (!lower && !upper && !digits && !symbols)
     return "Выберите хотя бы один тип символов";
