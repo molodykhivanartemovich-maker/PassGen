@@ -1,0 +1,12 @@
+{
+  "name": "passgen",
+  "version": "1.0.0",
+  "description": "PassGen - генератор надежных паролей",
+  "type": "module",
+  "scripts": {
+    "lint": "node --check src/logic.js && node --check src/app.js",
+    "test": "node --test tests/*.test.js",
+    "build": "rm -rf dist && mkdir dist && cp index.html style.css dist/ && cp -r src dist/src"
+  },
+  "license": "MIT"
+}

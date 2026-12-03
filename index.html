@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PassGen - генератор паролей</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>PassGen</h1>
+      <button id="theme" class="secondary">Темная тема</button>
+    </header>
+
+    <div class="result">
+      <input id="password" readonly placeholder="Здесь появится пароль" aria-label="Пароль">
+      <button id="copy">Копировать</button>
+    </div>
+    <p id="strength" class="strength"></p>
+
+    <label>Длина: <b id="length-value">12</b>
+      <input id="length" type="number" min="8" max="32" value="12">
+    </label>
+    <label><input id="lower" type="checkbox" checked> Строчные буквы (a-z)</label>
+    <label><input id="upper" type="checkbox" checked> Заглавные буквы (A-Z)</label>
+    <label><input id="digits" type="checkbox" checked> Цифры (0-9)</label>
+    <label><input id="symbols" type="checkbox"> Спецсимволы (!@#$...)</label>
+
+    <button id="generate" class="primary">Сгенерировать</button>
+    <p id="message" class="message" role="alert"></p>
+  </main>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
